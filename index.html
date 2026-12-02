@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КУРИРУЮ ВСЕ ЭТАПЫ ЗАГОРОДНОГО СТРОИТЕЛЬСТВА</title>
+  <style>
+    :root {
+      --bg-page: #FDF1C8;
+      --bg-surface: #FFFDF5;
+      --bg-warm: #F9E7AC;
+      --border-soft: #E5CD84;
+      --text-main: #262A2C;
+      --btn-bg: #7FA36E;
+      --btn-hover: #6B8F5A;
+      --btn-text: #1C221B;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    main {
+      max-width: 760px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 24px 20px;
+      margin-bottom: 22px;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    #block-1 {
+      background-color: var(--bg-warm);
+    }
+
+    h1, h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text-main);
+      overflow-wrap: break-word;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text-main);
+      margin: 14px 0 4px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    p {
+      margin: 8px 0;
+      color: var(--text-main);
+      overflow-wrap: break-word;
+    }
+
+    .next-step-note {
+      margin-top: 16px;
+      color: var(--text-main);
+    }
+
+    ul, ol {
+      margin: 10px 0;
+      padding-left: 22px;
+      color: var(--text-main);
+    }
+
+    li {
+      margin: 6px 0;
+      color: var(--text-main);
+      overflow-wrap: break-word;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .hero-photo {
+      width: 100%;
+      max-height: 380px;
+      object-fit: cover;
+      margin-top: 18px;
+    }
+
+    .stage-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .stage-card {
+      background-color: var(--bg-warm);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .stage-photo {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      margin-bottom: 12px;
+    }
+
+    .stage-card h3 {
+      margin-top: 0;
+    }
+
+    #block-5 ol > li {
+      background-color: var(--bg-warm);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 10px 0;
+      list-style-position: inside;
+    }
+
+    #block-5 ol > li h3 {
+      display: inline;
+      margin: 0;
+    }
+
+    #block-5 ol > li p {
+      margin-top: 6px;
+      color: var(--text-main);
+    }
+
+    .about-name {
+      margin: 0 0 6px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text-main);
+      overflow-wrap: break-word;
+    }
+
+    .about-role {
+      margin: 0 0 16px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--text-main);
+      overflow-wrap: break-word;
+    }
+
+    .portrait-wrap {
+      margin: 14px 0 18px;
+    }
+
+    .portrait-photo {
+      width: 7cm;
+      height: 7cm;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 20%;
+      border: 2px solid var(--border-soft);
+    }
+
+    .actions {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .actions a {
+      position: relative;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border: 1px solid var(--btn-hover);
+      border-radius: 10px;
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+      cursor: pointer;
+      max-width: 100%;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .actions a:hover {
+      background-color: var(--btn-hover);
+      border-color: var(--btn-hover);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--text-main);
+      outline-offset: 2px;
+    }
+
+    footer {
+      max-width: 760px;
+      width: 100%;
+      margin: 20px auto 0;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 16px 12px;
+      }
+
+      section {
+        padding: 18px 14px;
+        border-radius: 12px;
+      }
+
+      h1 {
+        font-size: 1.24rem;
+      }
+
+      h2, .about-name {
+        font-size: 1.2rem;
+      }
+
+      .hero-photo {
+        max-height: 260px;
+      }
+
+      .stage-photo {
+        max-height: 230px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .actions a {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="block-1">
+      <h1>КУРИРУЮ ВСЕ ЭТАПЫ ЗАГОРОДНОГО СТРОИТЕЛЬСТВА</h1>
+      <p>Помогаю пройти путь от выбора участка до жизни в готовом доме спокойно, системно и без потери вашего времени.</p>
+
+      <h3>Подбор и проверка участка</h3>
+      <p>Оцениваю локацию, ограничения, документы и риски до покупки, чтобы я не позволила взять проблемную землю.</p>
+
+      <h3>Контроль подрядчиков и этапов</h3>
+      <p>Подбираю проверенных специалистов по геодезии, геологии, проектированию, строительству, обустройству и обслуживанию дома и стыкую их работу.</p>
+
+      <h3>Экономический взгляд на бюджет и сметы</h3>
+      <p>Выстраиваю понятную логику расходов, проверяю расчёты и защищаю бюджет от лишних трат и строительного хаоса.</p>
+
+      <p class="next-step-note">Что будет дальше: быстро разберу задачу и подскажу первый шаг, без лишней суеты.</p>
+      <div class="actions">
+        <a href="https://max.ru/u/f9LHodD0cOJuU65UF9_wsqy8s9Mt_h0xRDgwfzkjkX_RZAADujRo7M8aG4Y" target="_blank" rel="noopener noreferrer">Обсудить задачу в MAX</a>
+        <a href="https://t.me/Oksana_FloraFin" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+        <a href="tel:+79133237163">Позвонить</a>
+      </div>
+
+      <img class="hero-photo" src="assets/rabochiprozes.jpeg" alt="Рабочий процесс куратора загородного строительства с документами и планом участка">
+    </section>
+
+    <section id="block-2">
+      <h2>Кому подойдёт моё сопровождение</h2>
+      <p>Вы цените своё время. Вам не нужно изучать земельное законодательство, обзванивать десятки подрядчиков и контролировать каждый шаг.</p>
+      <ul>
+        <li>Вы не хотите вникать в строительную и бумажную рутину.</li>
+        <li>Вы сохраняете привычный ритм жизни и работы, пока я организую процессы, документы и стыкую специалистов.</li>
+        <li>Вы принимаете ключевые решения по бюджету и этапам, опираясь на структурированную информацию, а не на разрозненные советы.</li>
+      </ul>
+    </section>
+
+    <section id="block-3">
+      <h2>С чем приходится сталкиваться без куратора</h2>
+      <ul>
+        <li>Приходится искать людей самостоятельно и сомневаться в результате: геодезия, геология, проект, стройка, обустройство.</li>
+        <li>Каждый исполнитель отвечает только за свой участок работы, а стыковать процессы и следить за документами остаётся на вас.</li>
+        <li>Уходит личное время и силы на то, во что вообще не хотелось вникать.</li>
+      </ul>
+    </section>
+
+    <section id="block-4">
+      <h2>Как я решаю эти задачи</h2>
+      <p>Беру на себя организацию и контроль на всех этапах:</p>
+      <div class="stage-cards">
+        <div class="stage-card">
+          <img class="stage-photo" src="assets/uchastok.png" alt="Подбор и проверка земельного участка">
+          <h3>1. Земля и сделка</h3>
+          <p>Подбор, проверка участка, сопровождение покупки и оформление.</p>
+        </div>
+        <div class="stage-card">
+          <img class="stage-photo" src="assets/stroika.png" alt="Подготовка к строительству, геодезия, геология и проектирование">
+          <h3>2. Подготовка к стройке</h3>
+          <p>Подбор специалистов по геодезии, геологии и проектированию.</p>
+        </div>
+        <div class="stage-card">
+          <img class="stage-photo" src="assets/hoom.png" alt="Готовый загородный дом и его обустройство">
+          <h3>3. Дом и жизнь в нём</h3>
+          <p>Подбор исполнителей на строительство, обустройство и дальнейшее обслуживание дома.</p>
+        </div>
+      </div>
+      <p>Вы не бегаете по исполнителям и не тонете в деталях — я веду вас по шагам с понятной логикой и расчётами.</p>
+    </section>
+
+    <section id="block-5">
+      <h2>Как проходит работа</h2>
+      <ol>
+        <li>
+          <h3>Сообщение или звонок</h3>
+          <p>Напишите мне в MAX, Telegram или позвоните сами — как вам удобнее.</p>
+        </li>
+        <li>
+          <h3>Видеовстреча и обсуждение задачи</h3>
+          <p>Знакомимся, сначала я слушаю вашу задачу и задаю уточняющие вопросы, а затем рассказываю об этапах работы и озвучиваю стоимость.</p>
+        </li>
+        <li>
+          <h3>Договор и старт</h3>
+          <p>Согласовываю условия, подписываю договор (при желании — через сервис безопасной сделки с поэтапной оплатой по актам) и приступаю к работе.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="about">
+      <h2>Обо мне</h2>
+      <p class="about-name">Оксана Липунова</p>
+      <p class="about-role">Куратор полного цикла: от выбора участка до готового дома</p>
+      <div class="portrait-wrap">
+        <img class="portrait-photo" src="assets/obomne.jpg" alt="Оксана Липунова — куратор загородного строительства">
+      </div>
+      <p>Я экономист, работала у застройщика и в подрядных строительных компаниях. Работаю в Новокузнецке и области, а также консультирую и разбираю задачи дистанционно.</p>
+      <ul>
+        <li>Курс «Женщина-эксперт по земле»</li>
+        <li>Курс «Инвестиции в земельные участки»</li>
+        <li>Программа «Продюсер проекта»</li>
+        <li>Членство в международном женском экспертном сообществе</li>
+      </ul>
+    </section>
+
+    <section id="block-7">
+      <h2>ОБСУДИМ ВАШУ ЗАДАЧУ</h2>
+      <p class="next-step-note">Что будет дальше: быстро разберу задачу и подскажу первый шаг, без лишней суеты — в Новокузнецке и области или дистанционно.</p>
+      <div class="actions">
+        <a href="https://max.ru/u/f9LHodD0cOJuU65UF9_wsqy8s9Mt_h0xRDgwfzkjkX_RZAADujRo7M8aG4Y" target="_blank" rel="noopener noreferrer">Обсудить задачу в MAX</a>
+        <a href="https://t.me/Oksana_FloraFin" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+        <a href="tel:+79133237163">Позвонить</a>
+      </div>
+    </section>
+  </main>
+
+  <footer></footer>
+</body>
+</html>
